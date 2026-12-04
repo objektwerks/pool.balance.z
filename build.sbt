@@ -7,7 +7,7 @@ lazy val common = Defaults.coreDefaultSettings ++ Seq(
   version := "0.18-SNAPSHOT",
   scalaVersion := "3.10.1",
   libraryDependencies ++= {
-    val jsoniterVersion = "2.44.0"
+    val jsoniterVersion = "2.45.0"
     Seq(
       "dev.zio" %% "zio" % zioVersion,
       "com.github.plokhotnyuk.jsoniter-scala" %% "jsoniter-scala-core" % jsoniterVersion,
