@@ -5,7 +5,7 @@ val zioLoggingVersion = "2.5.2"
 lazy val common = Defaults.coreDefaultSettings ++ Seq(
   organization := "objektwerks",
   version := "0.18-SNAPSHOT",
-  scalaVersion := "3.10.1",
+  scalaVersion := "3.10.2-RC1",
   libraryDependencies ++= {
     val jsoniterVersion = "2.45.0"
     Seq(
